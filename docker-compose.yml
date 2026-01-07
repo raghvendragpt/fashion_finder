@@ -1,0 +1,14 @@
+services:
+  fashion-finder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: fashion_finder_app
+    ports:
+      - "8501:8501"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    volumes:
+      - ./data:/app/data
+      - ./chroma_db:/app/chroma_db
+    restart: unless-stopped

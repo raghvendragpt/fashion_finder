@@ -1,0 +1,35 @@
+
+[
+    {
+      "item_id": "UW001",
+      "display_name": "Classic Blue Denim Jeans",
+      "category": "Trousers",
+      "color": "Blue",
+      "material": "Denim",
+      "style_tags": ["casual", "everyday", "classic"]
+    },
+    {
+      "item_id": "UW002",
+      "display_name": "White Organic Cotton T-Shirt",
+      "category": "T-Shirt",
+      "color": "White",
+      "material": "Cotton",
+      "style_tags": ["casual", "basic", "minimalist"]
+    },
+    {
+      "item_id": "UW003",
+      "display_name": "Black Pleated Midi Skirt",
+      "category": "Skirt",
+      "color": "Black",
+      "material": "Viscose",
+      "style_tags": ["smart-casual", "work", "elegant"]
+    },
+    {
+      "item_id": "UW004",
+      "display_name": "Beige Linen Trousers",
+      "category": "Trousers",
+      "color": "Beige",
+      "material": "Linen",
+      "style_tags": ["summer", "casual", "comfortable"]
+    }
+  ]

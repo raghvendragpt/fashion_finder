@@ -1,0 +1,4 @@
+.env
+*.ipynb
+chroma_db
+*.pkl

@@ -1,0 +1,21 @@
+
+[
+    {
+      "brand_id": "B001",
+      "brand_name": "Z-Fashion (Fast-Fashion)",
+      "sustainability_score": 2,
+      "sustainability_notes": "Rated 'Avoid'. Lacks transparency and uses synthetic materials extensively."
+    },
+    {
+      "brand_id": "B002",
+      "brand_name": "Patagonia",
+      "sustainability_score": 5,
+      "sustainability_notes": "Rated 'Great'. Strong environmental policies, uses sustainable materials like Tencel and Organic Cotton."
+    },
+    {
+      "brand_id": "B003",
+      "brand_name": "Stella McCartney",
+      "sustainability_score": 4,
+      "sustainability_notes": "Rated 'Good'. Known for luxury vegan fashion and use of recycled materials."
+    }
+  ]

@@ -1,0 +1,53 @@
+
+[
+    {
+      "product_id": "FF001",
+      "product_name": "Sharp Black Polyester Blazer",
+      "brand_id": "B001",
+      "category": "Blazer",
+      "color": "Black",
+      "material": "Polyester",
+      "style_tags": ["formal", "workwear", "structured"],
+      "price_usd": 49.99
+    },
+    {
+      "product_id": "ECO001",
+      "product_name": "Evergreen Tencel Blazer",
+      "brand_id": "B002",
+      "category": "Blazer",
+      "color": "Black",
+      "material": "Tencel",
+      "style_tags": ["formal", "sustainable", "workwear"],
+      "price_usd": 159.99
+    },
+    {
+      "product_id": "ECO002",
+      "product_name": "Artisan Recycled Wool Blazer",
+      "brand_id": "B003",
+      "category": "Blazer",
+      "color": "Charcoal",
+      "material": "Recycled Wool",
+      "style_tags": ["classic", "sustainable", "workwear"],
+      "price_usd": 220.00
+    },
+    {
+      "product_id": "FF002",
+      "product_name": "Fast-Fashion Blue Skinny Jeans",
+      "brand_id": "B001",
+      "category": "Trousers",
+      "color": "Blue",
+      "material": "Cotton-Polyester Blend",
+      "style_tags": ["casual", "trendy"],
+      "price_usd": 39.99
+    },
+    {
+      "product_id": "ECO003",
+      "product_name": "Sustainable Organic Cotton Jeans",
+      "brand_id": "B002",
+      "category": "Trousers",
+      "color": "Blue",
+      "material": "Organic Cotton",
+      "style_tags": ["casual", "classic", "sustainable"],
+      "price_usd": 120.00
+    }
+  ]
